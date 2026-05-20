@@ -1,0 +1,84 @@
+id: waitlist
+title: Join the Waitlist
+description: Sign up to be notified when we launch!
+table: waitlist_submissions
+
+# Optional: custom styles
+styles:
+  primaryColor: "#4F46E5"
+  fontFamily: "Inter, system-ui, sans-serif"
+  borderRadius: "8px"
+
+fields:
+  - name: email
+    type: email
+    label: Email Address
+    required: true
+    placeholder: you@example.com
+
+  - name: role
+    type: select
+    label: Your Role
+    required: true
+    options:
+      - value: developer
+        label: Developer
+      - value: designer
+        label: Designer
+      - value: pm
+        label: Product Manager
+      - value: other
+        label: Other
+
+  - name: interests
+    type: checkbox
+    label: What are you interested in?
+    options:
+      - value: updates
+        label: Product updates
+      - value: beta
+        label: Beta access
+      - value: newsletter
+        label: Newsletter
+
+  - name: experience
+    type: radio
+    label: Experience Level
+    required: true
+    options:
+      - value: beginner
+        label: Beginner (< 1 year)
+      - value: intermediate
+        label: Intermediate (1-5 years)
+      - value: senior
+        label: Senior (5+ years)
+
+  - name: start_date
+    type: date
+    label: When can you start?
+    min: today
+
+  - name: comments
+    type: textarea
+    label: Anything else you'd like to share?
+    maxLength: 500
+    rows: 4
+
+success:
+  message: "Thanks for joining! We'll be in touch soon."
+  redirect: null
+
+# Optional: email notifications
+notifications:
+  enabled: true
+  to: admin@example.com
+  subject: "New waitlist signup"
+  template: |
+    New waitlist submission:
+
+    Email: {{email}}
+    Role: {{role}}
+    Experience: {{experience}}
+    Interests: {{interests}}
+    Start Date: {{start_date}}
+    Comments: {{comments}}

@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Form Builder Theme Variables */
+.form-builder {
+  --fb-primary: #4F46E5;
+  --fb-primary-hover: #4338CA;
+  --fb-error: #DC2626;
+  --fb-success: #16A34A;
+  --fb-bg: #FFFFFF;
+  --fb-text: #1F2937;
+  --fb-text-secondary: #6B7280;
+  --fb-border: #D1D5DB;
+  --fb-border-focus: #4F46E5;
+  --fb-radius: 8px;
+  --fb-font: system-ui, -apple-system, sans-serif;
+  --fb-spacing: 1rem;
+}
+
+.form-builder {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--fb-spacing);
+  font-family: var(--fb-font);
+  color: var(--fb-text);
+}
+
+.form-builder h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--fb-text);
+}
+
+.form-builder form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fb-spacing);
+}
+
+.form-builder .field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-builder label {
+  font-weight: 500;
+  color: var(--fb-text);
+  font-size: 0.875rem;
+}
+
+.form-builder label .required {
+  color: var(--fb-error);
+  margin-left: 0.25rem;
+}
+
+.form-builder input,
+.form-builder textarea,
+.form-builder select {
+  width: 100%;
+  padding: 0.625rem;
+  border: 1px solid var(--fb-border);
+  border-radius: var(--fb-radius);
+  font-size: 1rem;
+  font-family: var(--fb-font);
+  transition: border-color 0.15s;
+}
+
+.form-builder input:focus,
+.form-builder textarea:focus,
+.form-builder select:focus {
+  outline: none;
+  border-color: var(--fb-border-focus);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.form-builder textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-builder .checkbox-group,
+.form-builder .radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-builder .checkbox-option,
+.form-builder .radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-builder input[type="checkbox"],
+.form-builder input[type="radio"] {
+  width: auto;
+  cursor: pointer;
+}
+
+.form-builder .error {
+  color: var(--fb-error);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.form-builder button[type="submit"] {
+  background-color: var(--fb-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--fb-radius);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.form-builder button[type="submit"]:hover {
+  background-color: var(--fb-primary-hover);
+}
+
+.form-builder button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-builder .success-message {
+  padding: 1rem;
+  background-color: #ECFDF5;
+  border: 1px solid var(--fb-success);
+  border-radius: var(--fb-radius);
+  color: var(--fb-success);
+  font-weight: 500;
+}
+
+.form-builder .error-message {
+  padding: 1rem;
+  background-color: #FEF2F2;
+  border: 1px solid var(--fb-error);
+  border-radius: var(--fb-radius);
+  color: var(--fb-error);
+  font-weight: 500;
+}
+
+/* Honeypot field - hidden from users */
+.form-builder .honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
