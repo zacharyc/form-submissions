@@ -13,6 +13,12 @@ A YAML-based form builder with Supabase backend, inspired by Tally.so. Define fo
 - **Embeddable** - Use via iframe or direct links
 - **Zero Cost** - Runs entirely on free tiers (Vercel + Supabase + Resend)
 
+## 📚 Documentation
+
+- **[DEPLOYMENT.md](./DEPLOYMENT.md)** - Complete production deployment guide
+- **[DEPLOYMENT_CHECKLIST.md](./DEPLOYMENT_CHECKLIST.md)** - Quick deployment checklist
+- **[DEVELOPMENT.md](./DEVELOPMENT.md)** - Local development reference
+
 ## Quick Start
 
 ### 1. Prerequisites
@@ -376,11 +382,14 @@ Add these in Vercel Project Settings → Environment Variables:
 
 ```
 NEXT_PUBLIC_SUPABASE_URL=https://yourproject.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your-production-anon-key
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_your-key
+SUPABASE_SECRET_KEY=sb_secret_your-key
 RESEND_API_KEY=your-resend-api-key
 ```
 
-**Important:** Don't use your local Supabase credentials in production!
+**Important:**
+- Don't use your local Supabase credentials in production!
+- The secret key should only be used server-side (it's not exposed to the browser)
 
 ### 5. Configure Resend for Email Notifications
 

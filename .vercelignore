@@ -1,0 +1,13 @@
+# Supabase local files (not needed in production)
+supabase/.branches
+supabase/.temp
+
+# Development files
+.env.local
+DEVELOPMENT.md
+DEPLOYMENT.md
+DEPLOYMENT_CHECKLIST.md
+
+# Documentation (optional - remove these lines if you want docs in production)
+*.md
+!README.md
